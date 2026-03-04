@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+bronze/
+silver/
+gold/
+*.csv
+*.parquet
+postgresql.jar
+.DS_Store
